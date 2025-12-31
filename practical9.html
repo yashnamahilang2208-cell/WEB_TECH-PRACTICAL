@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Page using Div and Span</title>
+  <style>
+    /* --- Base styles (mobile-first) --- */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+      color: #222;
+    }
+
+    .container {
+      width: 90%;
+      margin: 0 auto;
+      padding: 1rem;
+    }
+
+    /* Header */
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #333;
+      color: #fff;
+      padding: 1rem;
+      border-radius: 8px;
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+
+    .nav {
+      display: flex;
+      gap: 1rem;
+    }
+
+    .nav span {
+      cursor: pointer;
+      color: #ccc;
+      font-size: 0.9rem;
+    }
+
+    .nav span:hover {
+      color: #fff;
+      text-decoration: underline;
+    }
+
+    /* Hero Section */
+    .hero {
+      text-align: center;
+      background-color: #fff;
+      padding: 2rem;
+      margin: 1.5rem 0;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .hero span.title {
+      display: block;
+      font-size: 2rem;
+      font-weight: bold;
+      margin-bottom: 0.5rem;
+    }
+
+    .hero span.subtitle {
+      display: block;
+      color: #555;
+      font-size: 1rem;
+    }
+
+    /* Content Grid */
+    .content {
+      display: grid;
+      gap: 1rem;
+      grid-template-columns: 1fr;
+    }
+
+    .card {
+      background-color: #fff;
+      border-radius: 8px;
+      padding: 1rem;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .card span.title {
+      display: block;
+      font-weight: bold;
+      color: #333;
+      margin-bottom: 0.4rem;
+    }
+
+    .card span.text {
+      display: block;
+      color: #555;
+      font-size: 0.95rem;
+    }
+
+    /* Footer */
+    .footer {
+      text-align: center;
+      background-color: #333;
+      color: #fff;
+      padding: 1rem;
+      margin-top: 2rem;
+      border-radius: 8px;
+      font-size: 0.9rem;
+    }
+
+    /* --- Responsive Layout --- */
+    @media (min-width: 600px) {
+      .content {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 900px) {
+      .content {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="logo">My Website</div>
+      <div class="nav">
+        <span>Home</span>
+        <span>About</span>
+        <span>Services</span>
+        <span>Contact</span>
+      </div>
+    </div>
+
+    <div class="hero">
+      <span class="title">Welcome to Our Page</span>
+      <span class="subtitle">Built using only div and span elements</span>
+    </div>
+
+    <div class="content">
+      <div class="card">
+        <span class="title">Responsive Layout</span>
+        <span class="text">Uses media queries to adjust layout for tablet and desktop screens.</span>
+      </div>
+      <div class="card">
+        <span class="title">Mobile First</span>
+        <span class="text">Design starts simple for mobile and expands for larger devices.</span>
+      </div>
+      <div class="card">
+        <span class="title">Clean Design</span>
+        <span class="text">Minimal styling with flexible units and CSS grid.</span>
+      </div>
+    </div>
+
+    <div class="footer">
+      <span>© Copyright 2025.All rights are reserved. </span>
+    </div>
+  </div>
+</body>
+</html>

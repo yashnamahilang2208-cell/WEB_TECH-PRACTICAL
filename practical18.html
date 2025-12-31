@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+.hidden { display: none; }
+.highlight { background-color: yellow; }
+</style>
+
+<div id="box">This is a box</div>
+<button onclick="toggleBox()">Toggle Box</button>
+
+<script>
+function toggleBox() {
+    document.getElementById("box").classList.toggle("hidden");
+    document.getElementById("box").classList.toggle("highlight");
+}
+</script>
+
+</body>
+</html>

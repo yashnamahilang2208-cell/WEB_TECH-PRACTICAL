@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Selectors Demo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<style>
+    /* Universal Selector - applies to all elements */
+* {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 5px;
+  padding: 5px;
+}
+
+/* ID Selector */
+#main-title {
+  color: hotpink;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+/* Class Selector */
+.highlight {
+  background-color: blanchedalmond;
+  font-weight: bold;
+  color: rosybrown;
+  font-style: italic;
+}
+
+/* Descendant Selector */
+.container p {
+  color: rosybrown;
+  font-style: italic;
+  background-color: blanchedalmond;
+  font-weight: bold;
+}
+
+/* Group Selector */
+h3, p {
+  border-bottom: 1px solid gray;
+  padding-bottom: 5px;
+}
+.para h3{
+    font-weight: bold;
+    font-size: 25px;
+}
+.para p{
+    color: rosybrown;
+    font-style: italic;
+    background-color: blanchedalmond;
+}
+
+</style>
+<body>
+
+  <h1 id="main-title">Welcome to CSS Selector</h1>
+  <h2>Class Selector</h2>
+  <p class="highlight">This text uses a class selector.</p>
+
+  <div class="container">
+    <h2>Descendant Selector</h2>
+    <p>This text is inside a div with the class 'container'.</p>
+  </div>
+  <div class="para">
+    <h3>Grouped Selector </h3>
+    <p>This text will also be styled by the grouped selector.</p>
+</div>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="area">Hover here</div>
+
+<script>
+var area = document.getElementById("area");
+
+area.addEventListener("mouseover", function () {
+    area.style.color = "red";
+});
+
+area.addEventListener("mouseout", function () {
+    area.style.color = "black";
+});
+
+document.addEventListener("keydown", function (e) {
+    console.log("Key pressed:", e.key);
+});
+</script>
+
+</body>
+</html>

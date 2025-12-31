@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Advanced CSS Styling</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body {
+        font-family: "Segoe UI", sans-serif;
+        color: #333;
+        background-image: url("background-image.webp");
+        background-size: cover;
+        padding: 20px;
+        background-position: center;
+        display: flex;
+        flex-direction: column;
+        position: relative;
+    }
+    .hero-section {
+        text-align: center;
+        background-color: rgb(242, 240, 237);
+        border: 3px solid gray;
+        border-radius: 12px;
+        padding: 40px 20px;
+        margin-bottom: 30px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    }
+    .content {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+        flex-grow: 1;
+        margin-top: 100px;
+    }
+    .card {
+        background: rgb(242, 240, 237);
+        width: 400px;
+        height: 200px;
+        border: 2px solid gray;
+        border-radius: 10px;
+        padding: 40px;
+        margin: 20px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        transition: all 0.3s ease;
+        border-color: gray;
+        text-align: center;
+    }
+    .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 25px grey;
+    }
+    .footer {
+        text-align: center;
+        background: rgb(242, 240, 237);
+        color: black;
+        padding: 15px;
+        margin-top: 110px;
+        border: 3px solid gray;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    }
+    </style>
+    <body>
+    <div class="hero-section">
+        <h1>Welcome to My Styled Page</h1>
+        <p>Exploring the power of the CSS Box Model</p>
+    </div>
+
+    <div class="content">
+        <section class="card">
+        <h2>Box Model Mastery</h2>
+        <br />
+        <p>
+            The CSS box model defines how elements are displayed — including
+            content, padding, border, and margin.
+        </p>
+    </section>
+    <section class="card">
+        <h2>Backgrounds and Borders</h2>
+        <br />
+        <p>
+            Combine backgrounds, borders, and shadows for elegant designs to
+            beautify web page.
+        </p>
+    </section>
+    <section class="card">
+        <h2>Margins and Padding</h2>
+        <br />
+        <p>Margins and Padding define text and spacing between texts.</p>
+    </section>
+    </div>
+
+    <div class="footer">
+        <p>© Copyright 2025. All rights are reserved.</p>
+    </div>
+</body>
+</html>

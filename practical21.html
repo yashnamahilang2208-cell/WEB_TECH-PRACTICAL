@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <canvas id="canvas" width="200" height="150"></canvas>
+
+<script>
+var c = document.getElementById("canvas");
+var ctx = c.getContext("2d");
+
+/* Rectangle */
+ctx.fillStyle = "green";
+ctx.fillRect(20, 20, 80, 40);
+
+/* Circle */
+ctx.beginPath();
+ctx.arc(140, 70, 25, 0, Math.PI * 2);
+ctx.fillStyle = "blue";
+ctx.fill();
+</script>
+
+</body>
+</html>

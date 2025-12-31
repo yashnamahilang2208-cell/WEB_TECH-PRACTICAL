@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calculate Square</title>
+</head>
+<body>
+
+    <h2>Square of a Number</h2>
+
+    <input type="number" id="num" placeholder="Enter a number">
+    <br><br>
+
+    <button onclick="showSquare()">Calculate Square</button>
+
+    <script>
+        // Function with parameter
+        function calculateSquare(num) {
+            return num * num;
+        }
+
+        // Function called on button click
+        function showSquare() {
+            var number = document.getElementById("num").value;
+            var result = calculateSquare(number);
+            alert("Square is: " + result);
+        }
+    </script>
+
+</body>
+</html>

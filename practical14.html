@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Scope of var, let, const</title>
+</head>
+<body>
+
+<script>
+{
+    var a = 10;
+    let b = 20;
+    const c = 30;
+
+    console.log("Inside block:");
+    console.log(a); // 10
+    console.log(b); // 20
+    console.log(c); // 30
+}
+
+console.log("Outside block:");
+console.log(a); // Accessible
+console.log(b); // Error
+console.log(c); // Error
+</script>
+
+</body>
+</html>
